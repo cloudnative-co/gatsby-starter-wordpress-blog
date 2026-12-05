@@ -51,5 +51,20 @@
     "serve": "gatsby serve",
     "clean": "gatsby clean",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
+  },
+  "overrides": {
+    "ws@^5.0.0": "^5.2.8",
+    "ws@^6.0.0": "^6.2.7",
+    "ws@^7.0.0": "^7.5.14",
+    "node-forge": "^1.4.4"
+  },
+  "resolutions": {
+    "**/@graphql-tools/url-loader/ws": "^7.5.14",
+    "**/engine.io/ws": "^7.5.14",
+    "**/engine.io-client/ws": "^7.5.14",
+    "**/gatsby-recipes/ws": "^7.5.14",
+    "**/webpack-dev-server/ws": "^6.2.7",
+    "**/subscriptions-transport-ws/ws": "^5.2.8",
+    "**/node-forge": "^1.4.4"
   }
 }
